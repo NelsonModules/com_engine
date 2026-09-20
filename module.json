@@ -1,0 +1,24 @@
+{
+  "module": "com_engine",
+  "title": "com_engine",
+  "version": "1.0.0",
+  "author": "Allan CORNET",
+  "summary": "Windows COM/ActiveX automation for Nelson.",
+  "description": "actxserver, actxcontrollist, COM object get/set/invoke and Excel helpers (COM_xlsread/COM_xlswrite). Windows only.",
+  "license": "LGPL-3.0-or-later",
+  "builtin": true,
+  "platforms": [
+    "win64",
+    "woa64"
+  ],
+  "nelson": ">=2.0.0",
+  "dependencies": {},
+  "keywords": [
+    "nelson",
+    "com_engine",
+    "com",
+    "activex",
+    "ole",
+    "windows"
+  ]
+}

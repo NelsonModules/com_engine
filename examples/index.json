@@ -1,0 +1,7 @@
+{"schemaVersion":1,"examples":[
+  {"file":"COM_ADODB.m","title":"Read a database through COM","description":"Query the bundled sample database with an automation server.","tags":["database","interop"],"requirements":["windows","external-application"]},
+  {"file":"COM_excel.m","title":"Automate a spreadsheet application","description":"Open and manipulate a workbook through COM automation.","tags":["spreadsheet","interop"],"requirements":["windows","external-application"]},
+  {"file":"COM_read_xmldom.m","title":"Read XML through COM","description":"Inspect an XML document with the system DOM component.","tags":["xml","interop"],"requirements":["windows"]},
+  {"file":"COM_write_xmldom.m","title":"Create XML through COM","description":"Build an XML document with the system DOM component.","tags":["xml","interop"],"requirements":["windows"]},
+  {"file":"COM_vbscript.m","title":"Use the script control","description":"Evaluate a small expression through the Windows script control.","tags":["interop","script"],"requirements":["windows","external-application"]}
+]}
